@@ -7,6 +7,7 @@ SverigeLinux is aiming to be a complete deployment system for Linux servers and 
 * FusionDirectory for user management etc.
 * Bind for DNS
 * isc-dhcp-server
+* tftp-hpa for PXE-boot
 * Dovecot for IMAP
 * Roundcube for webmail
 * ownCloud for cloud storage
@@ -54,3 +55,6 @@ As of now, the instructions are partly in swedish. Hopefully you will be able to
 1. Create another virtual machine and set it to PXE-boot. Give the network adapter the MAC address from the above step
 
 1. Power up the virtual machine and watch it be automatically installed.
+
+## Docs
+Read [FAI documentation](http://fai-project.org/fai-guide/) to get a grip on remote installation with FAI. 
