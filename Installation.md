@@ -50,7 +50,7 @@ As of now, the instructions are partly in swedish. Hopefully you will be able to
 
 1. For the built-in DHCP-server to function correctly during PXE-boot, all other DHCP-servers on the network must be turned off/deactivated. Otherwise the installation of clients will most probably fail. 
 
-1. Edit /etc/dhcp/dhcpd.conf on the server and modify the MAC address entry on for example "workstation00" to fit your needs. For my KVM network the MAC addresses follow the pattern 52:54:00:xx:xx:xx 
+1. Edit /etc/dhcp/dhcpd.conf on the server and modify the MAC address entry on for example "workstation00" to fit your needs. To be really wild and crazy, rename "workstation00" to "elementary00". For my KVM network the MAC addresses follow the pattern 52:54:00:xx:xx:xx YMMV.
 
 1. Restart the DHCP-service with `service isc-dhcp-server restart` to reload the config.
 
@@ -58,11 +58,16 @@ As of now, the instructions are partly in swedish. Hopefully you will be able to
 
 1. Power up the virtual machine and watch it be automatically installed.
 
+1. Login to the newly installed machine with **sverigelinux** and the root password set in the server installation.
+
 ## Docs
 Read [FAI documentation](http://fai-project.org/fai-guide/) to get a grip on remote installation with FAI.
+
 Read [Debian-LAN wiki](https://wiki.debian.org/DebianLAN/)
 
 ## Notable places to start digging
 `/srv/fai/config`
+
 `/etc/dhcp/dhcpd.conf` 
+
 `/srv/tftp/fai`
