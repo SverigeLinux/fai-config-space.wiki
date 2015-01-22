@@ -14,7 +14,9 @@ SverigeLinux is aiming to be a complete deployment system for Linux servers and 
 * Munin and Icinga for monitoring
 
 The goal is to have most configuration info in the LDAP directory, such as DHCP-leases, DNS-entries, user profiles and email addresses. We're not there yet though. Another goal of the project is to be able to install all these things with no or minimal interaction. We also have a rather lengthy roadmap.
+
 **A note of caution: This system is by no means production ready!** As of now, it contains several ugly hacks.
+
 ## Install prerequisites
 * The installation process requires an active DHCP-server to assign an IP address to communicate with the Internet.
 * The ideal situation would be to do the testing of the system on a separate network hidden behind a router/firewall. 
