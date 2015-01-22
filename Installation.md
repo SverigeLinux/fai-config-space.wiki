@@ -52,9 +52,17 @@ As of now, the instructions are partly in swedish. Hopefully you will be able to
 
 1. Edit /etc/dhcp/dhcpd.conf on the server and modify the MAC address entry on for example "workstation00" to fit your needs. For my KVM network the MAC addresses follow the pattern 52:54:00:xx:xx:xx 
 
+1. Restart the DHCP-service with `service isc-dhcp-server restart` to reload the config.
+
 1. Create another virtual machine and set it to PXE-boot. Give the network adapter the MAC address from the above step
 
 1. Power up the virtual machine and watch it be automatically installed.
 
 ## Docs
-Read [FAI documentation](http://fai-project.org/fai-guide/) to get a grip on remote installation with FAI. 
+Read [FAI documentation](http://fai-project.org/fai-guide/) to get a grip on remote installation with FAI.
+Read [Debian-LAN wiki](https://wiki.debian.org/DebianLAN/)
+
+## Notable places to start digging
+`/srv/fai/config`
+`/etc/dhcp/dhcpd.conf` 
+`/srv/tftp/fai`
