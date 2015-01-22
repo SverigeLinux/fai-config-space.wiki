@@ -31,6 +31,7 @@ Grab an .iso of it here: https://www.dropbox.com/s/34hfuog9upmxkbm/sverigelinux-
 VirtualBox, KVM, VMware, Proxmox or what ever you like. Create a virtual machine, mount the iso-file as a CD, and start the installation.
 ### Instructions
 As of now, the instructions are partly in swedish. Hopefully you will be able to follow along anyhow. If not, the dialogs are as follows:
+
 1. Standard install or Special. Choose Special to customize IP, domain etc. Use **space** to select.
 
 1. Fixed IP address of the server to be used after the installation
@@ -42,7 +43,7 @@ As of now, the instructions are partly in swedish. Hopefully you will be able to
 1. Domain name for the domain/LDAP/Kerberos etc. 
 
 ## After installation
-1. Open your browser and go to https://IP-address-of-server/ where the starting point of the system is. Add this IP address as DNS-server to the computer you are using.
+1. Open your browser and go to [https://IP-address-of-server/](https://IP-address-of-server/) where the starting point of the system is. Add this IP address as DNS-server to the computer you are using. Expect a warning in your browser due to a self-signed certificate.
 
 1. Log in via SSH using **root** and the password you supplied in the installation process.
 
