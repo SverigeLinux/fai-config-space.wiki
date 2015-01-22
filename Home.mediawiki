@@ -1,0 +1,4 @@
+=SverigeLinux=
+This is the SverigeLinux main wiki page. Other information will follow in due time.
+
+Check out the instructions for [[Installation]]
