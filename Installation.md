@@ -27,7 +27,7 @@ The goal is to have most configuration info in the LDAP directory, such as DHCP-
 ## Virtual Machine
 To install SverigeLinux in a virtual machine environment follow these steps.
 ### Download .iso-file
-Grab an .iso of it here: https://www.dropbox.com/s/34hfuog9upmxkbm/sverigelinux-0.0.4-prealpha.iso?dl=0
+Grab an .iso of it here: https://www.dropbox.com/s/zdfar4lbrslfp3d/sverigelinux-0.0.5-prealpha.iso?dl=0
 ### Create virtual machine
 VirtualBox, KVM, VMware, Proxmox or what ever you like. Create a virtual machine, mount the iso-file as a CD, and start the installation.
 ### Instructions
